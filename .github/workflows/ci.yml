@@ -1,0 +1,50 @@
+name: Checks
+
+# This repo is public, so standard machines are free, Macs included.
+# Anyone can open a pull request, so keep it safe: a read-only token, no secrets,
+# never "pull_request_target", and actions pinned to an exact commit.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  core:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      has_app: ${{ steps.look.outputs.has_app }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: scripts/check.sh core
+      - name: Is there an Xcode project yet?
+        id: look
+        run: if [ -d App.xcodeproj ]; then echo "has_app=true"; else echo "has_app=false"; fi >> "$GITHUB_OUTPUT"
+
+  apps:
+    needs: core
+    if: needs.core.outputs.has_app == 'true'
+    runs-on: xcode-27
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Use Xcode 27.2
+        run: sudo xcode-select -s /Applications/Xcode_27.2.app
+      - name: Show simulators
+        run: xcrun simctl list devices available
+      - run: scripts/check.sh apps
+        env:
+          PHONE_SIM: iPhone 17
+          WATCH_SIM: Apple Watch SE 3 (44mm)

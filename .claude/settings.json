@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(scripts/check.sh)",
+      "Bash(scripts/check.sh *)",
+      "Bash(python3 scripts/training_plan.py check)",
+      "Bash(python3 scripts/training_plan.py table)",
+      "Bash(python3 scripts/training_plan.py dates *)",
+      "Bash(swift build *)",
+      "Bash(swift test *)",
+      "Bash(xcrun simctl list *)",
+      "Bash(xcodebuild -list *)",
+      "Bash(xcodebuild -version)",
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git show *)",
+      "WebFetch(domain:developer.apple.com)",
+      "WebFetch(domain:docs.swift.org)",
+      "mcp__xcode__DocumentationSearch"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(brew *)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(pip *)",
+      "Bash(pip3 *)",
+      "Bash(xcodebuild archive *)",
+      "Bash(xcrun devicectl *)",
+      "Edit(/scripts/training_plan.py)",
+      "Bash(python3 scripts/training_plan.py build)",
+      "Edit(/Config/App.xcconfig)",
+      "Edit(/.claude/**)",
+      "mcp__xcode__XcodeRM"
+    ],
+    "deny": [
+      "Read(/Config/Local.xcconfig)",
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(*.p8)",
+      "Read(*.p12)",
+      "Read(*.mobileprovision)",
+      "Bash(sudo *)",
+      "Bash(git push --force *)",
+      "Bash(git push -f *)",
+      "Bash(git reset --hard *)",
+      "Bash(xcrun altool *)",
+      "Bash(xcrun notarytool *)",
+      "Bash(security *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/session_start.py"
+            ],
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/guard_commit.py"
+            ],
+            "timeout": 20
+          }
+        ]
+      },
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/guard_edit.py"
+            ],
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/after_edit.py"
+            ],
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

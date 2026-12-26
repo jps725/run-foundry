@@ -1,0 +1,14 @@
+// The only place for the app's name and identity. Everything else refers to these settings.
+// The name is tentative and safe to change at any time.
+APP_DISPLAY_NAME = Run Foundry
+
+// Hard to change later: read docs/adr/0004-name.md, then replace "example" before the first install.
+// Keep the app's name out of it, so a new name never touches it.
+APP_BUNDLE_ID = com.example.runapp
+WATCH_BUNDLE_ID = $(APP_BUNDLE_ID).watchkitapp
+
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
+
+// Your Apple team ID goes in Config/Local.xcconfig, which git ignores.
+#include? "Local.xcconfig"

@@ -1,0 +1,4618 @@
+{
+ "schemaVersion": 1,
+ "id": "couch-to-half-44",
+ "title": "Couch to 5K to 10K to half marathon",
+ "weeksCount": 44,
+ "notice": "General training information, not medical advice.",
+ "rules": {
+  "maxSessionGrowth": 1.1,
+  "maxWeekGrowth": 1.12,
+  "repeatWeekAfterMissedSessions": 2,
+  "stepBackWeeksAfterDaysOff": [
+   [
+    7,
+    1
+   ],
+   [
+    14,
+    2
+   ],
+   [
+    21,
+    4
+   ]
+  ]
+ },
+ "stages": [
+  {
+   "id": "walk",
+   "title": "Walk first",
+   "firstWeek": 1,
+   "lastWeek": 2
+  },
+  {
+   "id": "to-5k",
+   "title": "Couch to 5K",
+   "firstWeek": 3,
+   "lastWeek": 18
+  },
+  {
+   "id": "to-10k",
+   "title": "5K to 10K",
+   "firstWeek": 19,
+   "lastWeek": 26
+  },
+  {
+   "id": "hold",
+   "title": "Hold and catch up",
+   "firstWeek": 27,
+   "lastWeek": 28
+  },
+  {
+   "id": "to-half",
+   "title": "10K to half",
+   "firstWeek": 29,
+   "lastWeek": 44
+  }
+ ],
+ "weeks": [
+  {
+   "week": 1,
+   "stage": "walk",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w01-a",
+     "slot": "A",
+     "kind": "walk",
+     "title": "Brisk walk",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "walk",
+       "seconds": 900
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w01-b",
+     "slot": "B",
+     "kind": "walk",
+     "title": "Brisk walk",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "walk",
+       "seconds": 900
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w01-c",
+     "slot": "C",
+     "kind": "walk",
+     "title": "Brisk walk",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "walk",
+       "seconds": 1020
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "stage": "walk",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w02-a",
+     "slot": "A",
+     "kind": "walk",
+     "title": "Brisk walk",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "walk",
+       "seconds": 1080
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w02-b",
+     "slot": "B",
+     "kind": "walk",
+     "title": "Walk with short jogs",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 30
+        },
+        {
+         "kind": "walk",
+         "seconds": 180
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w02-c",
+     "slot": "C",
+     "kind": "walk",
+     "title": "Brisk walk",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "walk",
+       "seconds": 1200
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w03-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 1, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 7,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 60
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w03-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 1, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 8,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 60
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w03-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 1, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 8,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 60
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w04-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 1.5, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 6,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 90
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w04-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 1.5, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 7,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 90
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w04-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 1.5, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 7,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 90
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w05-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 2, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 120
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w05-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 2, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 6,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 120
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w05-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 2, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 6,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 120
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "stage": "to-5k",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w06-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 1.5, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 90
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w06-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 1.5, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 6,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 90
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w06-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 1.5, walk 1.5",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 6,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 90
+        },
+        {
+         "kind": "walk",
+         "seconds": 90
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w07-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 3, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 180
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w07-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 3, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 180
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w07-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 3, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 180
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w08-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 4, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 240
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w08-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 4, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 240
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w08-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 4, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 240
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w09-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 6, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 360
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w09-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 6, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 360
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w09-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 6, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 360
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "stage": "to-5k",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w10-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 3, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 180
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w10-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 3, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 180
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w10-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 3, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 180
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w11-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 7, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 420
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w11-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 7, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 420
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w11-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 7, walk 2",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 420
+        },
+        {
+         "kind": "walk",
+         "seconds": 120
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 12,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w12-a",
+     "slot": "A",
+     "kind": "intervals",
+     "title": "Run 11, walk 3",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 1,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 660
+        },
+        {
+         "kind": "walk",
+         "seconds": 180
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w12-b",
+     "slot": "B",
+     "kind": "intervals",
+     "title": "Run 11, walk 3",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 660
+        },
+        {
+         "kind": "walk",
+         "seconds": 180
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w12-c",
+     "slot": "C",
+     "kind": "intervals",
+     "title": "Run 11, walk 3",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 660
+        },
+        {
+         "kind": "walk",
+         "seconds": 180
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 13,
+   "stage": "to-5k",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w13-a",
+     "slot": "A",
+     "kind": "steady",
+     "title": "Run 16 minutes",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "run",
+       "seconds": 960
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w13-b",
+     "slot": "B",
+     "kind": "steady",
+     "title": "Run 20 minutes",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "run",
+       "seconds": 1200
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w13-c",
+     "slot": "C",
+     "kind": "steady",
+     "title": "Run 24 minutes",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "run",
+       "seconds": 1440
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 14,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w14-a",
+     "slot": "A",
+     "kind": "steady",
+     "title": "Run 20 minutes",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "run",
+       "seconds": 1200
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w14-b",
+     "slot": "B",
+     "kind": "steady",
+     "title": "Run 24 minutes",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "run",
+       "seconds": 1440
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w14-c",
+     "slot": "C",
+     "kind": "steady",
+     "title": "Run 30 minutes",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "kind": "run",
+       "seconds": 1800
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 15,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w15-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w15-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w15-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 180
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 16,
+   "stage": "to-5k",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w16-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w16-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w16-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 17,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w17-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 240
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w17-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w17-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 420
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 18,
+   "stage": "to-5k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w18-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w18-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w18-c",
+     "slot": "C",
+     "kind": "checkpoint",
+     "title": "First 5K",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 60
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ],
+     "stopAtMeters": 5000
+    }
+   ]
+  },
+  {
+   "week": 19,
+   "stage": "to-10k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w19-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w19-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w19-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 20,
+   "stage": "to-10k",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w20-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 240
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w20-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w20-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 21,
+   "stage": "to-10k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w21-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w21-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 240
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w21-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 60
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 22,
+   "stage": "to-10k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w22-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w22-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w22-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 420
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 23,
+   "stage": "to-10k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w23-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w23-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w23-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 6,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 180
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 24,
+   "stage": "to-10k",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w24-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w24-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w24-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 25,
+   "stage": "to-10k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w25-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w25-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w25-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 7,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 26,
+   "stage": "to-10k",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w26-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w26-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w26-c",
+     "slot": "C",
+     "kind": "checkpoint",
+     "title": "First 10K",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 7,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ],
+     "stopAtMeters": 10000
+    }
+   ]
+  },
+  {
+   "week": 27,
+   "stage": "hold",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w27-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w27-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w27-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 7,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 28,
+   "stage": "hold",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w28-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w28-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w28-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 29,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w29-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w29-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w29-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 7,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 30,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w30-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 240
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w30-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w30-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 8,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 31,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w31-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w31-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w31-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 9,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 32,
+   "stage": "to-half",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w32-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w32-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 240
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w32-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 6,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 33,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w33-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w33-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 240
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w33-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 10,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 34,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w34-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w34-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w34-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 11,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 35,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w35-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w35-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w35-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 12,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 36,
+   "stage": "to-half",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w36-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w36-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 360
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w36-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 8,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 37,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w37-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w37-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w37-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 13,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 38,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w38-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w38-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w38-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 14,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 39,
+   "stage": "to-half",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w39-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 240
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w39-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w39-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 10,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 40,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w40-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w40-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w40-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 14,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 41,
+   "stage": "to-half",
+   "cutback": false,
+   "sessions": [
+    {
+     "id": "w41-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w41-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 5,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w41-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 15,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 42,
+   "stage": "to-half",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w42-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 240
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w42-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 4,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w42-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 11,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 43,
+   "stage": "to-half",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w43-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 480
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w43-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 3,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 120
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w43-c",
+     "slot": "C",
+     "kind": "long",
+     "title": "Long run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 6,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "run",
+       "seconds": 300
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "week": 44,
+   "stage": "to-half",
+   "cutback": true,
+   "sessions": [
+    {
+     "id": "w44-a",
+     "slot": "A",
+     "kind": "easy",
+     "title": "Easy run",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 2,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w44-b",
+     "slot": "B",
+     "kind": "easy",
+     "title": "Short and loose",
+     "blocks": [
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "warmup"
+      },
+      {
+       "repeat": 1,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      },
+      {
+       "kind": "walk",
+       "seconds": 300,
+       "role": "cooldown"
+      }
+     ]
+    },
+    {
+     "id": "w44-c",
+     "slot": "C",
+     "kind": "race",
+     "title": "Half marathon",
+     "blocks": [
+      {
+       "repeat": 21,
+       "steps": [
+        {
+         "kind": "run",
+         "seconds": 540
+        },
+        {
+         "kind": "walk",
+         "seconds": 60
+        }
+       ]
+      }
+     ],
+     "stopAtMeters": 21097.5
+    }
+   ]
+  }
+ ]
+}

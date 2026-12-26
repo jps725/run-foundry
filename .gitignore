@@ -1,0 +1,36 @@
+# macOS and Xcode
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Swift packages
+.build/
+.swiftpm/
+
+# Signing and private settings: never commit these
+Config/Local.xcconfig
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+
+# Exported runs and routes
+*.gpx
+*.fit
+exports/
+
+# Claude Code: personal files
+.claude/settings.local.json
+.claude/agent-memory-local/
+.claude/worktrees/
+CLAUDE.local.md
+__pycache__/
